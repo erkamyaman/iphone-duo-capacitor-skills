@@ -6,6 +6,9 @@ The other iPhone Duo skills cover SwiftUI, UIKit and AVFoundation. This one cove
 
 Works with Claude Code, and with any agent that reads `SKILL.md` files.
 
+> [!IMPORTANT]
+> **No crypto token.** This project has no coin or token, and never will. Any token using its name or mine (for example on pump.fun) is not mine: I did not create it, I don't endorse it, and I take no money from it. Don't buy it.
+
 ## Install
 
 ```bash
