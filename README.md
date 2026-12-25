@@ -2,7 +2,7 @@
 
 Agent skills for adapting **Capacitor** apps to iPhone Duo and Android foldables: laying out around the crease, reading the hinge angle and posture, window size classes, the Device Posture and Viewport Segments polyfill, the outer display, and moving an Ionic tab bar to the edge iOS puts native bars on.
 
-The other iPhone Duo skills cover SwiftUI, UIKit and AVFoundation. This one covers the web view: Capacitor, Ionic, Angular, React and Vue.
+For native layouts and camera work, see [iPhone Duo Skills by @mirzaaghazadeh](https://github.com/mirzaaghazadeh/iphone-duo-skills), which covers SwiftUI, UIKit and AVFoundation. This collection covers the web view in Capacitor and Ionic apps built with Angular, React or Vue.
 
 Works with Claude Code, and with any agent that reads `SKILL.md` files.
 
